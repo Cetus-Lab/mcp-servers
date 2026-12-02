@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/google-news-fast-mcp",
+  "title": "Google News & Global Press Fast Intelligence MCP",
+  "description": "Search Google News & Bing News RSS across 28+ countries by keyword, topic or timeframe in 1s.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/google-news-fast-scraper",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/google-news-fast-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--google-news-fast-scraper.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

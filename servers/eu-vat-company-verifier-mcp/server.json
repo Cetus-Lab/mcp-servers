@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/eu-vat-company-verifier-mcp",
+  "title": "EU VIES VAT, GLEIF LEI & Company KYB Verifier MCP",
+  "description": "Validate European VAT numbers via official EC VIES, lookup GLEIF LEI entities & domain RDAP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/eu-vat-company-verifier-mcp",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/eu-vat-company-verifier-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--eu-vat-company-verifier-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

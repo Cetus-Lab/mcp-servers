@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/ats-jobs-hiring-signals-mcp",
+  "title": "Job Listings & Hiring Signals MCP (Greenhouse, Ashby, Lever)",
+  "description": "Search 17,000+ live tech jobs by keyword across 114+ unicorns & Greenhouse, Ashby, Lever, Workable.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/ats-jobs-hiring-signals-mcp",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/ats-jobs-hiring-signals-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--ats-jobs-hiring-signals-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

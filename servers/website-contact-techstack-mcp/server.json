@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/website-contact-techstack-mcp",
+  "title": "Website Contact Finder, Tech Stack & Email DNS Verifier MCP",
+  "description": "Extract company emails, phones & EU VAT, detect 65+ tech/ad pixels, and verify MX, SPF & DMARC.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/website-contact-techstack-email-verifier",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/website-contact-techstack-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--website-contact-techstack-email-verifier.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

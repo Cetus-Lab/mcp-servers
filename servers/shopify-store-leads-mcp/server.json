@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/shopify-store-leads-mcp",
+  "title": "Shopify Store Leads, Apps, Ad Pixels & Products MCP",
+  "description": "Find & audit Shopify stores by keyword or URL: emails, Klaviyo/Meta pixels, gaps & product prices.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/shopify-store-leads-scraper",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/shopify-store-leads-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--shopify-store-leads-scraper.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

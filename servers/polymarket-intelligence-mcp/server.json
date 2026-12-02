@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/polymarket-intelligence-mcp",
+  "title": "Polymarket Orderbook, Arbitrage & Market Intelligence MCP",
+  "description": "Real-time Polymarket prediction odds, CLOB L2 orderbook depth, spreads & NegRisk arbitrage scanner.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/polymarket-intelligence-mcp",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/polymarket-intelligence-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--polymarket-intelligence-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
