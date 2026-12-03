@@ -18,6 +18,8 @@ High-efficiency, sub-second B2B intelligence, job market, e-commerce, press, and
 
 | **EU TED Public Tenders & Horizon Business Grants MCP** | `https://cetus--eu-public-tenders-grants-mcp.apify.actor/mcp` | [Docs](https://apify.com/cetus/eu-public-tenders-grants-mcp) |
 
+| **Google Ads Transparency & Competitor Ad Spy MCP** | `https://cetus--google-ads-transparency-scraper.apify.actor/mcp` | [Docs](https://apify.com/cetus/google-ads-transparency-scraper) |
+
 ## Authentication
 
 All endpoints accept standard MCP Streamable-HTTP (`POST /mcp`) authenticated with an [Apify API Token](https://console.apify.com/settings/integrations) ($5.00 monthly free usage credit included on the Free tier):
