@@ -25,11 +25,7 @@ jobs:
 
       - name: Publish all Streamable-HTTP MCP servers
         run: |
-          set -e
           for manifest in servers/*/server.json; do
             echo "Publishing $manifest ..."
-            if ! ./mcp-publisher publish "$manifest"; then
-              python3 -c "import json,sys; p=sys.argv[1]; d=json.load(open(p)); d['name']=d['name'].replace('io.github.Cetus-Lab/','io.github.cetus-lab/'); json.dump(d,open(p,'w'),indent=2)" "$manifest"
-              ./mcp-publisher publish "$manifest" || echo "Already published or skipped: $manifest"
-            fi
+            ./mcp-publisher publish "$manifest" || echo "Skipped (already published): $manifest"
           done

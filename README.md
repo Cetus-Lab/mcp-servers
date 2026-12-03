@@ -16,6 +16,8 @@ High-efficiency, sub-second B2B intelligence, job market, e-commerce, press, and
 | **SEC EDGAR Form D Startup Funding & Form 4 Insiders MCP** | `https://cetus--sec-edgar-startup-funding-insiders-mcp.apify.actor/mcp` | [Docs](https://apify.com/cetus/sec-edgar-startup-funding-insiders-mcp) |
 | **Polymarket Orderbook, Arbitrage & Market Intelligence MCP** | `https://cetus--polymarket-intelligence-mcp.apify.actor/mcp` | [Docs](https://apify.com/cetus/polymarket-intelligence-mcp) |
 
+| **EU TED Public Tenders & Horizon Business Grants MCP** | `https://cetus--eu-public-tenders-grants-mcp.apify.actor/mcp` | [Docs](https://apify.com/cetus/eu-public-tenders-grants-mcp) |
+
 ## Authentication
 
 All endpoints accept standard MCP Streamable-HTTP (`POST /mcp`) authenticated with an [Apify API Token](https://console.apify.com/settings/integrations) ($5.00 monthly free usage credit included on the Free tier):
