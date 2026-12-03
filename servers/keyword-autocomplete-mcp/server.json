@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/keyword-autocomplete-mcp",
+  "title": "Google, YouTube & Amazon Keyword Autocomplete MCP",
+  "description": "Expand seed keywords across Google, YouTube, Amazon, Bing & DuckDuckGo with relevance & intent.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/google-youtube-amazon-keyword-scraper",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/keyword-autocomplete-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--google-youtube-amazon-keyword-scraper.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/saas-marketplace-leads-mcp",
+  "title": "Chrome, Shopify & WordPress App Leads MCP",
+  "description": "Extract publisher emails, installs, ratings & pricing from Chrome, Shopify & WordPress stores.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/chrome-shopify-wordpress-app-leads-scraper",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/saas-marketplace-leads-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--chrome-shopify-wordpress-app-leads-scraper.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

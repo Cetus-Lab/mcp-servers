@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Cetus-Lab/workday-personio-jobs-mcp",
+  "title": "Workday, Personio & Enterprise Career Jobs MCP",
+  "description": "Search live Fortune 500 Workday, Personio & BambooHR career portals by keyword and location.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/cetus/workday-personio-career-jobs-scraper",
+  "repository": {
+    "url": "https://github.com/Cetus-Lab/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/workday-personio-jobs-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cetus--workday-personio-career-jobs-scraper.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API Bearer token (format: Bearer apify_api_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
