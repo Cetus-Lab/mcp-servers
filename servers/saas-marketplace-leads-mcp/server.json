@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/saas-marketplace-leads-mcp",
   "title": "Chrome, Shopify & WordPress App Leads MCP",
   "description": "Extract publisher emails, installs, ratings & pricing from Chrome, Shopify & WordPress stores.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/chrome-shopify-wordpress-app-leads-scraper",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

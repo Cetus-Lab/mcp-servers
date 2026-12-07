@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/eu-vat-company-verifier-mcp",
   "title": "EU VIES VAT, GLEIF LEI & Company KYB Verifier MCP",
   "description": "Validate European VAT numbers via official EC VIES, lookup GLEIF LEI entities & domain RDAP.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/eu-vat-company-verifier-mcp",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

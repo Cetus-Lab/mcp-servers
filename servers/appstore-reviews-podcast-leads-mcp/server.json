@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/appstore-reviews-podcast-leads-mcp",
   "title": "Apple App Store Reviews & Podcast Host Leads MCP",
   "description": "Extract iOS App Store user reviews, podcast directories, RSS feeds & verified host contact emails.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/appstore-reviews-podcast-leads-mcp",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

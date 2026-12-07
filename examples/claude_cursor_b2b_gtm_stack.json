@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "cetus-website-contacts-techstack": {
+      "url": "https://cetus--website-contact-techstack-email-verifier.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "cetus-google-ads-spy": {
+      "url": "https://cetus--google-ads-transparency-scraper.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "cetus-shopify-leads": {
+      "url": "https://cetus--shopify-store-leads-scraper.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "cetus-keyword-autocomplete": {
+      "url": "https://cetus--google-youtube-amazon-keyword-scraper.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "cetus-ats-unicorn-jobs": {
+      "url": "https://cetus--ats-jobs-hiring-signals-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "cetus-workday-enterprise-jobs": {
+      "url": "https://cetus--workday-personio-career-jobs-scraper.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}

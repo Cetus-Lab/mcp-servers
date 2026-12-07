@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/trade-show-venue-calendar-mcp",
   "title": "Global Trade Show & Expo Venue Calendar MCP",
   "description": "Query upcoming B2B trade shows, dates & exhibitor catalog links across 40+ global expo venues.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/trade-show-venue-calendar-mcp",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

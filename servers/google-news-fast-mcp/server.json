@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/google-news-fast-mcp",
   "title": "Google News & Global Press Fast Intelligence MCP",
   "description": "Search Google News & Bing News RSS across 28+ countries by keyword, topic or timeframe in 1s.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/google-news-fast-scraper",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

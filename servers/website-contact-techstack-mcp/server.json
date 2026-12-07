@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/website-contact-techstack-mcp",
   "title": "Website Contact Finder, Tech Stack & Email DNS Verifier MCP",
   "description": "Extract company emails, phones & EU VAT, detect 65+ tech/ad pixels, and verify MX, SPF & DMARC.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/website-contact-techstack-email-verifier",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

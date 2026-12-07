@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/keyword-autocomplete-mcp",
   "title": "Google, YouTube & Amazon Keyword Autocomplete MCP",
   "description": "Expand seed keywords across Google, YouTube, Amazon, Bing & DuckDuckGo with relevance & intent.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/google-youtube-amazon-keyword-scraper",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

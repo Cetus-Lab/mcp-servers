@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/sec-edgar-startup-funding-mcp",
   "title": "SEC EDGAR Form D Startup Funding & Form 4 Insiders MCP",
   "description": "Track US startup Form D VC funding rounds, executive officers & Form 4 insider equity trades.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/sec-edgar-startup-funding-insiders-mcp",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

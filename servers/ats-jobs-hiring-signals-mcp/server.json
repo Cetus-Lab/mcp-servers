@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/ats-jobs-hiring-signals-mcp",
   "title": "Job Listings & Hiring Signals MCP (Greenhouse, Ashby, Lever)",
   "description": "Search 17,000+ live tech jobs by keyword across 114+ unicorns & Greenhouse, Ashby, Lever, Workable.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/ats-jobs-hiring-signals-mcp",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

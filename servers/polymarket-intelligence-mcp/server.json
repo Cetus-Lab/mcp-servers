@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/polymarket-intelligence-mcp",
   "title": "Polymarket Orderbook, Arbitrage & Market Intelligence MCP",
   "description": "Real-time Polymarket prediction odds, CLOB L2 orderbook depth, spreads & NegRisk arbitrage scanner.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/polymarket-intelligence-mcp",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

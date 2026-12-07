@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/eu-public-tenders-grants-mcp",
   "title": "EU TED Public Tenders & Horizon Business Grants MCP",
   "description": "Search official European TED public procurement tenders & EU Horizon R&D grants in real time.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/eu-public-tenders-grants-mcp",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

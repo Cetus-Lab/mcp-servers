@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/shopify-store-leads-mcp",
   "title": "Shopify Store Leads, Apps, Ad Pixels & Products MCP",
   "description": "Find & audit Shopify stores by keyword or URL: emails, Klaviyo/Meta pixels, gaps & product prices.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/shopify-store-leads-scraper",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

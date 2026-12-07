@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/github-stargazers-leads-mcp",
   "title": "GitHub Stargazers, Contributors & Tech Leads MCP",
   "description": "Extract GitHub contributors, stargazers, verified commit emails, companies & developer profiles.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/github-stargazers-developer-leads-scraper",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

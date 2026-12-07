@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/google-ads-transparency-mcp",
   "title": "Google Ads Transparency & Competitor Ad Spy MCP",
   "description": "Spy on competitor Google Search, YouTube & Display ads, active days, variations & EU DSA reach.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/google-ads-transparency-scraper",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",

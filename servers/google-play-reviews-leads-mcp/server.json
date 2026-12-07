@@ -3,7 +3,7 @@
   "name": "io.github.Cetus-Lab/google-play-reviews-leads-mcp",
   "title": "Google Play Reviews & Developer Leads MCP",
   "description": "Extract Google Play app metadata, verified developer emails, legal addresses & user reviews.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/cetus/google-play-reviews-developer-leads-scraper",
   "repository": {
     "url": "https://github.com/Cetus-Lab/mcp-servers",
