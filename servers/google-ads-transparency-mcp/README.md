@@ -1,5 +1,7 @@
 # Google Ads Transparency & Competitor Ad Spy MCP (`io.github.Cetus-Lab/google-ads-transparency-mcp`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-google-ads-transparency-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/google-ads-transparency-scraper](https://apify.com/cetus/google-ads-transparency-scraper)
 > - **Remote MCP Endpoint:** `https://cetus--google-ads-transparency-scraper.apify.actor/mcp`
