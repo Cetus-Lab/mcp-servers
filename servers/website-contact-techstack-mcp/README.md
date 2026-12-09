@@ -1,5 +1,7 @@
 # Website Contact Finder, Tech Stack & Email DNS Verifier MCP (`io.github.Cetus-Lab/website-contact-techstack-mcp`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-website-contact-techstack-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/website-contact-techstack-email-verifier](https://apify.com/cetus/website-contact-techstack-email-verifier)
 > - **Remote MCP Endpoint:** `https://cetus--website-contact-techstack-email-verifier.apify.actor/mcp`

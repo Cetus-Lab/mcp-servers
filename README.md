@@ -1,5 +1,7 @@
 # Cetus Lab — High-Speed Rust B2B Scrapers, Lead Enrichers & Remote MCP Servers
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-website-contact-techstack-mcp)
+
 Sub-second **B2B Lead Generation, Competitor Ad Spy, E-Commerce Intelligence, Job Feeds, SEO Keyword Autocomplete, Corporate KYB, and Financial Filing APIs** engineered natively in **Rust (`128 MB` RAM, `$0` proxy surcharges)** — callable both as **Remote Streamable-HTTP Model Context Protocol (MCP) Servers** (*Claude Desktop, Claude Code, Cursor, VS Code Copilot, Windsurf, n8n*) and **1-call Synchronous JSON REST APIs**.
 
 > **Free Monthly Tier Included:** Every tool below runs on Apify's free `$5.00/month` usage credit (**1,400 to 4,100 free records every month** with no credit card required).
