@@ -73,7 +73,7 @@ Engineered in native **Rust** by **Cetus Lab** (`128 MB` RAM container, `< 3s` e
 
 - **Zero-Friction Keyword Search (`keywords`):** Just enter `["AI Engineer", "Rust", "Account Executive"]` and search simultaneously across **OpenAI, Anthropic, Perplexity, ElevenLabs, Harvey, Cognition, Stripe, Ramp, Plaid, Brex, Databricks, Cloudflare, Datadog, Linear, Supabase, Vercel, Zscaler, Okta, Vanta, 1Password, Notion, Figma, Clay, Apollo, Adyen, DeepL, Mistral, Alan, Canonical, DoorDash, Airbnb**, and 80+ more scaleups.
 - **6 Major ATS Platforms in One Unified Schema:** Supports **Greenhouse**, **Ashby** (including structured `salaryMin` / `salaryMax` compensation bands), **Lever**, **SmartRecruiters**, **Workable**, and **Recruitee**.
-- **B2B Outbound Buying-Signal Engine:** Spot companies hiring aggressively for `Security`, `RevOps`, `Data Engineering`, or `Enterprise Sales` (`inspect_company_hiring_signals`) and optionally enrich their verified corporate LinkedIn URL and emails (`enrichCompanyContacts`).
+- **B2B Outbound Tech-Stack & Buying-Signal Engine (Zero LLM Cost):** Automatically extracts **`mentionedTechStack`** (75+ Cloud, AI, Data, CRM, ERP & Security tools like `Snowflake`, `Kubernetes`, `HubSpot`, `Rust`, `SOC 2`), exact **`minYearsExperience`** (`0` for true Fresher/New Grad roles), and **`visaSponsorship`** from job descriptions — plus optional `requiredTechStack` & `maxExperienceYears` filters and corporate LinkedIn/email enrichment (`enrichCompanyContacts`).
 - **Streamable-HTTP MCP Standby Server:** Query live hiring signals directly inside **Claude Desktop, Cursor, n8n (`mcpClientTool`), and Make**.
 
 ---

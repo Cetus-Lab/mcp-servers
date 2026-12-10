@@ -65,8 +65,8 @@ Institutional-grade native Rust Apify Actor & **Model Context Protocol (MCP) Ser
 
 ## 4 High-ROI Workflows in One 128 MB Rust Actor
 
-1. **`form_d_funding` (Newly Funded Private Startups & VC Rounds — Before Crunchbase):**
-   - Parses raw SEC `Form D` XML filings within hours of submission to extract **company name**, **headquarters city/state**, **direct issuer phone number**, **exact `amountRaisedUsd` & `offeringAmountUsd`**, **investor count**, **industry**, and **named Founders, Executive Officers & Directors**.
+1. **`form_d_funding` (Newly Funded Private Startups & VC Rounds — Before Crunchbase, Now with Auto Website & Email Discovery!):**
+   - Parses raw SEC `Form D` XML filings within hours of submission to extract **company name**, **headquarters city/state**, **direct issuer phone number**, **exact `amountRaisedUsd` & `offeringAmountUsd`**, **investor count**, **industry**, and **named Founders, Executive Officers & Directors** — plus **`excludeAmendments`** (first-time rounds only) and optional **`enrichStartupContacts`** (resolves official **startup website domain**, **LinkedIn company URL**, **published emails incl. Cloudflare `data-cfemail`**, and **Google Workspace / M365 MX provider**, filling the #1 gap in raw SEC filings!).
 2. **`form_4_insiders` (Real-Time C-Suite & Director Buying / Selling):**
    - Parses raw `Form 4` ownership XML filings to isolate high-conviction open-market purchases (`Code P`) and sales (`Code S`), computing exact `shares × pricePerShareUsd = transactionValueUsd`.
 3. **`filings_search` (EDGAR Full-Text Search Across 10-K, 10-Q, 8-K, S-1, 13F-HR):**

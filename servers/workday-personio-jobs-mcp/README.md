@@ -81,7 +81,7 @@ Compiled as a zero-bloat native **Rust** binary running inside **128 MB RAM** wi
   - **Retail & Consumer:** Target
 - **Universal Custom URL Auto-Converter:** Paste any Workday career link (with or without locale segments such as `/en-US/`, e.g. `https://ferrari.wd3.myworkdayjobs.com/en-US/Ferrari_Careers`), Personio portal (`https://{slug}.jobs.personio.de` or `.personio.com`), or BambooHR career page (`https://{slug}.bamboohr.com/careers`) into `careerUrls` (also accepts `urls` and `startUrls`).
 - **Server-Side Workday CXS Search + Word-Boundary Precision:** Passes primary search terms directly into Workday's `"searchText"` API for single-request relevance, then enforces strict whole-word boundary matching so `"AI"` never false-matches `"Retail"` and `"Intern"` never false-matches `"Internal"`.
-- **Normalized Seniority & Workplace Intelligence:** Automatically classifies roles into `entry`, `mid`, `senior_staff`, or `leadership`, detects `remote` / `hybrid` / `onsite`, resolves multi-location Workday paths, and aborts remaining concurrent tasks immediately once `maxJobs` is reached.
+- **Normalized Seniority, Tech-Stack & Experience Intelligence (Zero LLM Cost):** Automatically classifies roles into `entry`, `mid`, `senior_staff`, or `leadership`, extracts **`mentionedTechStack`**, **`minYearsExperience`** (`0` for true New Grad/Fresher openings), and **`visaSponsorship`**, supports `requiredTechStack` & `maxExperienceYears` filters, and aborts remaining concurrent tasks immediately once `maxJobs` is reached.
 - **Transparent Pay-Per-Event Pricing:** `$0.0015` per validated job record (`$1.50 / 1,000` jobs) via `enterprise-job-scraped`, charged strictly after extraction with full support for `maxTotalChargeUsd` spend caps.
 
 ---
