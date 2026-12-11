@@ -1,5 +1,7 @@
 # Shopify Store Leads, Apps, Ad Pixels & Products MCP (`io.github.Cetus-Lab/shopify-store-leads-mcp`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-shopify-store-leads-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/shopify-store-leads-scraper](https://apify.com/cetus/shopify-store-leads-scraper)
 > - **Remote MCP Endpoint:** `https://cetus--shopify-store-leads-scraper.apify.actor/mcp`
