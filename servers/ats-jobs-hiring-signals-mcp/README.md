@@ -1,5 +1,7 @@
 # Job Listings & Hiring Signals MCP (Greenhouse, Ashby, Lever) (`io.github.Cetus-Lab/ats-jobs-hiring-signals-mcp`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-ats-jobs-hiring-signals-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/ats-jobs-hiring-signals-mcp](https://apify.com/cetus/ats-jobs-hiring-signals-mcp)
 > - **Remote MCP Endpoint:** `https://cetus--ats-jobs-hiring-signals-mcp.apify.actor/mcp`

@@ -1,5 +1,7 @@
 # Apple App Store Reviews & Podcast Host Leads MCP (`io.github.Cetus-Lab/appstore-reviews-podcast-leads-mcp`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-appstore-reviews-podcast-leads-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/appstore-reviews-podcast-leads-mcp](https://apify.com/cetus/appstore-reviews-podcast-leads-mcp)
 > - **Remote MCP Endpoint:** `https://cetus--appstore-reviews-podcast-leads-mcp.apify.actor/mcp`
