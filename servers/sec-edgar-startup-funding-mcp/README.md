@@ -1,5 +1,7 @@
 # SEC EDGAR Form D Startup Funding & Form 4 Insiders MCP (`io.github.Cetus-Lab/sec-edgar-startup-funding-mcp`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-sec-edgar-startup-funding-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/sec-edgar-startup-funding-insiders-mcp](https://apify.com/cetus/sec-edgar-startup-funding-insiders-mcp)
 > - **Remote MCP Endpoint:** `https://cetus--sec-edgar-startup-funding-insiders-mcp.apify.actor/mcp`
