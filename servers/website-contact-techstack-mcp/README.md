@@ -1,8 +1,6 @@
 # Website Contact Finder, Tech Stack & Email DNS Verifier MCP (`io.github.Cetus-Lab/website-contact-techstack-mcp`)
 
-[![Website Contact, Tech Stack & Email Verifier MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/website-contact-techstack-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/website-contact-techstack-mcp)
-
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-website-contact-techstack-mcp)
+<p><a href="https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-website-contact-techstack-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" height="20"></a>&nbsp;<a href="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/website-contact-techstack-mcp"><img src="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/website-contact-techstack-mcp/badges/score.svg" alt="Website Contact, Tech Stack & Email Verifier MCP connector" height="20"></a></p>
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/website-contact-techstack-email-verifier](https://apify.com/cetus/website-contact-techstack-email-verifier)

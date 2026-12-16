@@ -1,6 +1,6 @@
 # EU TED Public Tenders & Horizon Business Grants MCP (`io.github.Cetus-Lab/eu-public-tenders-grants-mcp`)
 
-[![EU TED Public Tenders & Grants MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/eu-public-tenders-grants-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/eu-public-tenders-grants-mcp)
+<p><a href="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/eu-public-tenders-grants-mcp"><img src="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/eu-public-tenders-grants-mcp/badges/score.svg" alt="EU TED Public Tenders & Grants MCP connector" height="20"></a></p>
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/eu-public-tenders-grants-mcp](https://apify.com/cetus/eu-public-tenders-grants-mcp)

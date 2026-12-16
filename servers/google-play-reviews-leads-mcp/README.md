@@ -1,6 +1,6 @@
 # Google Play Reviews & Developer Leads MCP (`io.github.Cetus-Lab/google-play-reviews-leads-mcp`)
 
-[![Google Play Reviews & Developer Leads MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-play-reviews-leads-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-play-reviews-leads-mcp)
+<p><a href="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-play-reviews-leads-mcp"><img src="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-play-reviews-leads-mcp/badges/score.svg" alt="Google Play Reviews & Developer Leads MCP connector" height="20"></a></p>
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/google-play-reviews-developer-leads-scraper](https://apify.com/cetus/google-play-reviews-developer-leads-scraper)

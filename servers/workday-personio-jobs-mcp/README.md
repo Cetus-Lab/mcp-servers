@@ -1,6 +1,6 @@
 # Workday, Personio & Enterprise Career Jobs MCP (`io.github.Cetus-Lab/workday-personio-jobs-mcp`)
 
-[![Workday & Personio Enterprise Jobs MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/workday-personio-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/workday-personio-jobs-mcp)
+<p><a href="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/workday-personio-jobs-mcp"><img src="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/workday-personio-jobs-mcp/badges/score.svg" alt="Workday & Personio Enterprise Jobs MCP connector" height="20"></a></p>
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/workday-personio-career-jobs-scraper](https://apify.com/cetus/workday-personio-career-jobs-scraper)

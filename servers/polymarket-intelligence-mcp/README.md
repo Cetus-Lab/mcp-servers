@@ -1,8 +1,6 @@
 # Polymarket Orderbook, Arbitrage & Market Intelligence MCP (`io.github.Cetus-Lab/polymarket-intelligence-mcp`)
 
-[![Polymarket Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/polymarket-intelligence-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/polymarket-intelligence-mcp)
-
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-polymarket-intelligence-mcp)
+<p><a href="https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-polymarket-intelligence-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" height="20"></a>&nbsp;<a href="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/polymarket-intelligence-mcp"><img src="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/polymarket-intelligence-mcp/badges/score.svg" alt="Polymarket Intelligence MCP connector" height="20"></a></p>
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/polymarket-intelligence-mcp](https://apify.com/cetus/polymarket-intelligence-mcp)

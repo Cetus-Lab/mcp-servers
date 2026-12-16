@@ -1,6 +1,6 @@
 # Global Trade Show & Expo Venue Calendar MCP (`io.github.Cetus-Lab/trade-show-venue-calendar-mcp`)
 
-[![Global Trade Show Venue Calendar MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/trade-show-venue-calendar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/trade-show-venue-calendar-mcp)
+<p><a href="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/trade-show-venue-calendar-mcp"><img src="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/trade-show-venue-calendar-mcp/badges/score.svg" alt="Global Trade Show Venue Calendar MCP connector" height="20"></a></p>
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/trade-show-venue-calendar-mcp](https://apify.com/cetus/trade-show-venue-calendar-mcp)

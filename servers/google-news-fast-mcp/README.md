@@ -1,6 +1,6 @@
 # Google News & Global Press Fast Intelligence MCP (`io.github.Cetus-Lab/google-news-fast-mcp`)
 
-[![Google News & Global Press MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-news-fast-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-news-fast-mcp)
+<p><a href="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-news-fast-mcp"><img src="https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-news-fast-mcp/badges/score.svg" alt="Google News & Global Press MCP connector" height="20"></a></p>
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/google-news-fast-scraper](https://apify.com/cetus/google-news-fast-scraper)
