@@ -1,5 +1,7 @@
 # Polymarket Orderbook, Arbitrage & Market Intelligence MCP (`io.github.Cetus-Lab/polymarket-intelligence-mcp`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-polymarket-intelligence-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/polymarket-intelligence-mcp](https://apify.com/cetus/polymarket-intelligence-mcp)
 > - **Remote MCP Endpoint:** `https://cetus--polymarket-intelligence-mcp.apify.actor/mcp`
