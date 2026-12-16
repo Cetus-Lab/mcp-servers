@@ -1,5 +1,7 @@
 # GitHub Stargazers, Contributors & Tech Leads MCP (`io.github.Cetus-Lab/github-stargazers-leads-mcp`)
 
+[![GitHub Stargazers & Developer Leads MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/github-stargazers-leads-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/github-stargazers-leads-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/github-stargazers-developer-leads-scraper](https://apify.com/cetus/github-stargazers-developer-leads-scraper)
 > - **Remote MCP Endpoint:** `https://cetus--github-stargazers-developer-leads-scraper.apify.actor/mcp`

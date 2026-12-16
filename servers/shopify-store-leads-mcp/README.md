@@ -1,5 +1,7 @@
 # Shopify Store Leads, Apps, Ad Pixels & Products MCP (`io.github.Cetus-Lab/shopify-store-leads-mcp`)
 
+[![Shopify Store Leads MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/shopify-store-leads-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/shopify-store-leads-mcp)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-shopify-store-leads-mcp)
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**

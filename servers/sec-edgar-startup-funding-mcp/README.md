@@ -1,5 +1,7 @@
 # SEC EDGAR Form D Startup Funding & Form 4 Insiders MCP (`io.github.Cetus-Lab/sec-edgar-startup-funding-mcp`)
 
+[![SEC EDGAR Startup Funding & Insiders MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/sec-edgar-startup-funding-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/sec-edgar-startup-funding-mcp)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-sec-edgar-startup-funding-mcp)
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**

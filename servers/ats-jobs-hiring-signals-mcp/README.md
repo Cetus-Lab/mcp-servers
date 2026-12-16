@@ -1,5 +1,7 @@
 # Job Listings & Hiring Signals MCP (Greenhouse, Ashby, Lever) (`io.github.Cetus-Lab/ats-jobs-hiring-signals-mcp`)
 
+[![ATS Job Listings & Hiring Signals MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/ats-jobs-hiring-signals-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/ats-jobs-hiring-signals-mcp)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-ats-jobs-hiring-signals-mcp)
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**

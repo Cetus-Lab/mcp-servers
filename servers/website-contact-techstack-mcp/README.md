@@ -1,5 +1,7 @@
 # Website Contact Finder, Tech Stack & Email DNS Verifier MCP (`io.github.Cetus-Lab/website-contact-techstack-mcp`)
 
+[![Website Contact, Tech Stack & Email Verifier MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/website-contact-techstack-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/website-contact-techstack-mcp)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-website-contact-techstack-mcp)
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**

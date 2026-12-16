@@ -1,5 +1,7 @@
 # EU VIES VAT, GLEIF LEI & Company KYB Verifier MCP (`io.github.Cetus-Lab/eu-vat-company-verifier-mcp`)
 
+[![EU VIES VAT & Company Verifier MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/eu-vat-company-verifier-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/eu-vat-company-verifier-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/eu-vat-company-verifier-mcp](https://apify.com/cetus/eu-vat-company-verifier-mcp)
 > - **Remote MCP Endpoint:** `https://cetus--eu-vat-company-verifier-mcp.apify.actor/mcp`

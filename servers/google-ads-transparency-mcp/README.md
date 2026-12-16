@@ -1,5 +1,7 @@
 # Google Ads Transparency & Competitor Ad Spy MCP (`io.github.Cetus-Lab/google-ads-transparency-mcp`)
 
+[![Google Ads Transparency MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-ads-transparency-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/google-ads-transparency-mcp)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-google-ads-transparency-mcp)
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**

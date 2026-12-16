@@ -1,5 +1,7 @@
 # Apple App Store Reviews & Podcast Host Leads MCP (`io.github.Cetus-Lab/appstore-reviews-podcast-leads-mcp`)
 
+[![Apple App Store Reviews & Podcast Leads MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/appstore-reviews-podcast-leads-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/appstore-reviews-podcast-leads-mcp)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-cetus-lab-mcp-servers-tree-main-servers-appstore-reviews-podcast-leads-mcp)
 
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**

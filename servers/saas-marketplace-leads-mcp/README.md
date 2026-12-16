@@ -1,5 +1,7 @@
 # Chrome, Shopify & WordPress App Leads MCP (`io.github.Cetus-Lab/saas-marketplace-leads-mcp`)
 
+[![Chrome, Shopify & WordPress SaaS Leads MCP connector](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/saas-marketplace-leads-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Cetus-Lab/saas-marketplace-leads-mcp)
+
 > **Hosted Remote Streamable-HTTP MCP Server & Sub-Second Rust REST API**
 > - **Try in Browser ($5/mo Free Credit Included):** [https://apify.com/cetus/chrome-shopify-wordpress-app-leads-scraper](https://apify.com/cetus/chrome-shopify-wordpress-app-leads-scraper)
 > - **Remote MCP Endpoint:** `https://cetus--chrome-shopify-wordpress-app-leads-scraper.apify.actor/mcp`
